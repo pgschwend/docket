@@ -1,0 +1,8 @@
+<resources>
+    <!-- Base application theme. The UI itself is drawn with Jetpack Compose. -->
+    <style name="Theme.Docket" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

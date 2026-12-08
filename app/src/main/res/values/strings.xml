@@ -1,0 +1,196 @@
+<resources>
+    <string name="app_name" translatable="false">Docket</string>
+
+    <!-- General -->
+    <string name="nav_todos">Todos</string>
+    <string name="nav_notes">Notes</string>
+    <string name="action_back">Back</string>
+    <string name="action_more">More</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_ok">OK</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_done">Done</string>
+    <string name="untitled">(untitled)</string>
+
+    <!-- Dates and reminders -->
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="reminder_none">No reminder</string>
+    <string name="reminder_at_time">At due time</string>
+    <string name="reminder_5m">5 minutes before</string>
+    <string name="reminder_15m">15 minutes before</string>
+    <string name="reminder_30m">30 minutes before</string>
+    <string name="reminder_1h">1 hour before</string>
+    <string name="reminder_2h">2 hours before</string>
+    <string name="reminder_1d">1 day before</string>
+    <string name="reminder_2d">2 days before</string>
+    <string name="reminder_1w">1 week before</string>
+    <string name="reminder_minutes">%d minutes before</string>
+
+    <!-- Notifications -->
+    <string name="channel_reminders">Reminders</string>
+    <string name="channel_reminders_desc">Reminders for due todos</string>
+    <string name="notif_due">Due: %s</string>
+    <string name="notif_reminder">Reminder</string>
+    <string name="notif_done">Done</string>
+    <string name="notif_snooze">In 1 hour</string>
+    <string name="todo_fallback">Todo</string>
+
+    <!-- Todo list -->
+    <string name="show_completed">Show completed</string>
+    <string name="hide_completed">Hide completed</string>
+    <string name="expand_all">Expand all</string>
+    <string name="collapse_all">Collapse all</string>
+    <string name="delete_completed_menu">Delete completed …</string>
+    <string name="deleted_item">“%1$s” deleted</string>
+    <string name="deleted_item_one">“%1$s” deleted (with 1 subitem)</string>
+    <string name="deleted_item_many">“%1$s” deleted (with %2$d subitems)</string>
+    <string name="deleted_count">%d todos deleted</string>
+    <string name="delete_completed_title">Delete completed?</string>
+    <string name="delete_completed_text">All completed todos (including their subitems) will be deleted.</string>
+    <string name="empty_todos">No todos yet</string>
+    <string name="all_done">All done</string>
+    <string name="empty_todos_hint">Type a todo below and press Enter.\nLong-press an item to move it or for more actions.</string>
+    <string name="collapse">Collapse</string>
+    <string name="expand">Expand</string>
+    <string name="details">Details</string>
+    <string name="cd_reminder">Reminder</string>
+    <string name="cd_note">Note</string>
+    <string name="cd_images">Images</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_details">Details …</string>
+    <string name="add_subitem">Add subitem</string>
+    <string name="indent">Indent</string>
+    <string name="outdent">Outdent</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="move_to_menu">Move to …</string>
+    <string name="new_todo_hint">New todo …</string>
+    <string name="add">Add</string>
+    <string name="subitem">Subitem</string>
+    <string name="move_to_title">Move to</string>
+    <string name="top_level">Top level</string>
+
+    <!-- Todo details -->
+    <string name="todo_title">Todo</string>
+    <string name="title_hint">Title</string>
+    <string name="section_due">Due</string>
+    <string name="add_date">Add date</string>
+    <string name="time">Time</string>
+    <string name="remove_time">Remove time</string>
+    <string name="remove_date">Remove date</string>
+    <string name="section_reminder">Reminder</string>
+    <string name="reminder_in_past">%s is in the past</string>
+    <string name="reminder_at">Notification on %s</string>
+    <string name="section_note">Note</string>
+    <string name="note_hint">More information …</string>
+    <string name="section_images">Images</string>
+    <string name="section_subitems">Subitems</string>
+    <string name="created_at">Created %s</string>
+    <string name="created_completed_at">Created %1$s · completed %2$s</string>
+    <string name="delete_todo_title">Delete todo?</string>
+    <string name="delete_todo_with_children">The todo and all its subitems will be deleted.</string>
+    <string name="delete_todo_text">The todo will be deleted.</string>
+
+    <!-- Images -->
+    <string name="photo">Photo</string>
+    <string name="image">Image</string>
+    <string name="sketch">Sketch</string>
+    <string name="delete_image_title">Delete image?</string>
+    <string name="delete_image_text">The image or drawing will be removed permanently.</string>
+    <string name="image_load_failed">Could not load image</string>
+    <string name="no_camera_app">No camera app found</string>
+
+    <!-- Notes -->
+    <string name="search_notes">Search notes</string>
+    <string name="close_search">Close search</string>
+    <string name="search">Search</string>
+    <string name="new_group">New group</string>
+    <string name="note_fab">Note</string>
+    <string name="empty_notes">No notes yet</string>
+    <string name="empty_notes_hint">Tap “Note” to create one. Groups help you keep them organized.</string>
+    <string name="no_results">No results</string>
+    <string name="group_general">General</string>
+    <string name="group_fallback">Group</string>
+    <string name="rename">Rename</string>
+    <string name="delete_group_menu">Delete group …</string>
+    <string name="group_empty">No notes – add one with +</string>
+    <string name="rename_group">Rename group</string>
+    <string name="delete_group_title">Delete group “%s”?</string>
+    <string name="delete_group_text">The notes are kept and moved to “General”.</string>
+    <string name="new_note_in">New note in %s</string>
+    <string name="edit_group">Edit group</string>
+    <string name="untitled_note">Untitled</string>
+    <string name="open">Open</string>
+    <string name="share_menu">Share …</string>
+    <string name="move_to_group">Move to group …</string>
+    <string name="name">Name</string>
+    <string name="choose_group">Choose group</string>
+    <string name="general_no_group">General (no group)</string>
+    <string name="note_fallback">Note</string>
+
+    <!-- Note editor and sharing -->
+    <string name="share">Share</string>
+    <string name="share_text_images">Share (text &amp; images)</string>
+    <string name="share_pdf">Share as PDF</string>
+    <string name="change_group">Change group …</string>
+    <string name="delete_note_menu">Delete note …</string>
+    <string name="note_body_hint">Write a note …</string>
+    <string name="delete_note_title">Delete note?</string>
+    <string name="delete_note_text">The note and all its drawings will be deleted permanently.</string>
+    <string name="share_note_chooser">Share note</string>
+    <string name="share_pdf_chooser">Share PDF</string>
+
+    <!-- Drawing -->
+    <string name="draw_title">Draw</string>
+    <string name="redo">Redo</string>
+    <string name="extend_page">Extend page</string>
+    <string name="reset_view">Reset view</string>
+    <string name="clear_all_menu">Clear all …</string>
+    <string name="clear_all_title">Clear everything?</string>
+    <string name="clear_all_text">All strokes will be removed. A background photo is kept. You can undo this.</string>
+    <string name="tool_pen">Pen</string>
+    <string name="tool_marker">Marker</string>
+    <string name="tool_eraser">Eraser</string>
+    <string name="tool_line">Line</string>
+    <string name="tool_arrow">Arrow</string>
+    <string name="tool_rect">Rectangle</string>
+    <string name="tool_ellipse">Ellipse</string>
+
+    <!-- Settings -->
+    <string name="appearance">Appearance</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="light_tint">Tint of the light theme</string>
+    <string name="tint_green">Sage green</string>
+    <string name="tint_blue">Misty blue</string>
+    <string name="drawing_section">Drawing</string>
+    <string name="stylus_only">Draw with stylus only</string>
+    <string name="stylus_only_desc">Fingers only pan and zoom (handy with an S Pen on a tablet).</string>
+    <string name="reminders_section">Reminders</string>
+    <string name="default_reminder">Default reminder</string>
+    <string name="default_reminder_desc">%s (when a due date is set)</string>
+    <string name="notifications">Notifications</string>
+    <string name="allowed">Allowed</string>
+    <string name="notifications_denied">Not allowed – tap to allow them</string>
+    <string name="exact_reminders">Exact reminders</string>
+    <string name="exact_denied">Not allowed – reminders may be slightly delayed. Tap to allow.</string>
+    <string name="data_section">Data</string>
+    <string name="data_desc">All data stays on this device only. A backup lets you move it to another device.</string>
+    <string name="create_backup">Create backup</string>
+    <string name="restore">Restore</string>
+    <string name="backup_done">Backed up: %1$d todos, %2$d notes, %3$d images</string>
+    <string name="restore_done">Restored: %1$d todos, %2$d notes</string>
+    <string name="error_msg">Error: %s</string>
+    <string name="restore_title">Restore backup?</string>
+    <string name="restore_text">All current todos, notes and images will be replaced by the contents of the backup.</string>
+    <string name="replace">Replace</string>
+    <string name="err_write">Could not write the file</string>
+    <string name="err_read">Could not read the file</string>
+    <string name="err_invalid_backup">Not a valid Docket backup</string>
+</resources>

@@ -1,0 +1,194 @@
+<resources>
+    <!-- General -->
+    <string name="nav_todos">Todos</string>
+    <string name="nav_notes">Notizen</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_more">Mehr</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_ok">OK</string>
+    <string name="action_undo">Rückgängig</string>
+    <string name="action_settings">Einstellungen</string>
+    <string name="action_done">Fertig</string>
+    <string name="untitled">(ohne Titel)</string>
+
+    <!-- Dates and reminders -->
+    <string name="today">Heute</string>
+    <string name="tomorrow">Morgen</string>
+    <string name="yesterday">Gestern</string>
+    <string name="reminder_none">Keine Erinnerung</string>
+    <string name="reminder_at_time">Zum Zeitpunkt</string>
+    <string name="reminder_5m">5 Minuten vorher</string>
+    <string name="reminder_15m">15 Minuten vorher</string>
+    <string name="reminder_30m">30 Minuten vorher</string>
+    <string name="reminder_1h">1 Stunde vorher</string>
+    <string name="reminder_2h">2 Stunden vorher</string>
+    <string name="reminder_1d">1 Tag vorher</string>
+    <string name="reminder_2d">2 Tage vorher</string>
+    <string name="reminder_1w">1 Woche vorher</string>
+    <string name="reminder_minutes">%d Minuten vorher</string>
+
+    <!-- Notifications -->
+    <string name="channel_reminders">Erinnerungen</string>
+    <string name="channel_reminders_desc">Erinnerungen an fällige Todos</string>
+    <string name="notif_due">Fällig: %s</string>
+    <string name="notif_reminder">Erinnerung</string>
+    <string name="notif_done">Erledigt</string>
+    <string name="notif_snooze">In 1 Std.</string>
+    <string name="todo_fallback">Todo</string>
+
+    <!-- Todo list -->
+    <string name="show_completed">Erledigte anzeigen</string>
+    <string name="hide_completed">Erledigte ausblenden</string>
+    <string name="expand_all">Alle aufklappen</string>
+    <string name="collapse_all">Alle zuklappen</string>
+    <string name="delete_completed_menu">Erledigte löschen …</string>
+    <string name="deleted_item">„%1$s“ gelöscht</string>
+    <string name="deleted_item_one">„%1$s“ gelöscht (mit 1 Unterpunkt)</string>
+    <string name="deleted_item_many">„%1$s“ gelöscht (mit %2$d Unterpunkten)</string>
+    <string name="deleted_count">%d Todos gelöscht</string>
+    <string name="delete_completed_title">Erledigte löschen?</string>
+    <string name="delete_completed_text">Alle erledigten Todos (inklusive ihrer Unterpunkte) werden gelöscht.</string>
+    <string name="empty_todos">Noch keine Todos</string>
+    <string name="all_done">Alles erledigt</string>
+    <string name="empty_todos_hint">Unten ein Todo eintippen und Enter drücken.\nLange drücken zum Verschieben oder für weitere Aktionen.</string>
+    <string name="collapse">Zuklappen</string>
+    <string name="expand">Aufklappen</string>
+    <string name="details">Details</string>
+    <string name="cd_reminder">Erinnerung</string>
+    <string name="cd_note">Notiz</string>
+    <string name="cd_images">Bilder</string>
+    <string name="menu_edit">Bearbeiten</string>
+    <string name="menu_details">Details …</string>
+    <string name="add_subitem">Unterpunkt hinzufügen</string>
+    <string name="indent">Einrücken</string>
+    <string name="outdent">Ausrücken</string>
+    <string name="move_up">Nach oben</string>
+    <string name="move_down">Nach unten</string>
+    <string name="move_to_menu">Verschieben nach …</string>
+    <string name="new_todo_hint">Neues Todo …</string>
+    <string name="add">Hinzufügen</string>
+    <string name="subitem">Unterpunkt</string>
+    <string name="move_to_title">Verschieben nach</string>
+    <string name="top_level">Oberste Ebene</string>
+
+    <!-- Todo details -->
+    <string name="todo_title">Todo</string>
+    <string name="title_hint">Titel</string>
+    <string name="section_due">Fällig</string>
+    <string name="add_date">Datum hinzufügen</string>
+    <string name="time">Uhrzeit</string>
+    <string name="remove_time">Uhrzeit entfernen</string>
+    <string name="remove_date">Datum entfernen</string>
+    <string name="section_reminder">Erinnerung</string>
+    <string name="reminder_in_past">Zeitpunkt %s liegt in der Vergangenheit</string>
+    <string name="reminder_at">Benachrichtigung am %s</string>
+    <string name="section_note">Notiz</string>
+    <string name="note_hint">Weitere Informationen …</string>
+    <string name="section_images">Bilder</string>
+    <string name="section_subitems">Unterpunkte</string>
+    <string name="created_at">Erstellt %s</string>
+    <string name="created_completed_at">Erstellt %1$s · erledigt %2$s</string>
+    <string name="delete_todo_title">Todo löschen?</string>
+    <string name="delete_todo_with_children">Das Todo und alle Unterpunkte werden gelöscht.</string>
+    <string name="delete_todo_text">Das Todo wird gelöscht.</string>
+
+    <!-- Images -->
+    <string name="photo">Foto</string>
+    <string name="image">Bild</string>
+    <string name="sketch">Skizze</string>
+    <string name="delete_image_title">Bild löschen?</string>
+    <string name="delete_image_text">Das Bild bzw. die Zeichnung wird endgültig entfernt.</string>
+    <string name="image_load_failed">Bild konnte nicht geladen werden</string>
+    <string name="no_camera_app">Keine Kamera-App gefunden</string>
+
+    <!-- Notes -->
+    <string name="search_notes">Notizen durchsuchen</string>
+    <string name="close_search">Suche schliessen</string>
+    <string name="search">Suchen</string>
+    <string name="new_group">Neue Gruppe</string>
+    <string name="note_fab">Notiz</string>
+    <string name="empty_notes">Noch keine Notizen</string>
+    <string name="empty_notes_hint">Mit „Notiz“ eine neue Notiz anlegen. Gruppen helfen beim Ordnen.</string>
+    <string name="no_results">Keine Treffer</string>
+    <string name="group_general">Allgemein</string>
+    <string name="group_fallback">Gruppe</string>
+    <string name="rename">Umbenennen</string>
+    <string name="delete_group_menu">Gruppe löschen …</string>
+    <string name="group_empty">Keine Notizen – mit + hinzufügen</string>
+    <string name="rename_group">Gruppe umbenennen</string>
+    <string name="delete_group_title">Gruppe „%s“ löschen?</string>
+    <string name="delete_group_text">Die Notizen bleiben erhalten und werden nach „Allgemein“ verschoben.</string>
+    <string name="new_note_in">Neue Notiz in %s</string>
+    <string name="edit_group">Gruppe bearbeiten</string>
+    <string name="untitled_note">Ohne Titel</string>
+    <string name="open">Öffnen</string>
+    <string name="share_menu">Teilen …</string>
+    <string name="move_to_group">In Gruppe verschieben …</string>
+    <string name="name">Name</string>
+    <string name="choose_group">Gruppe wählen</string>
+    <string name="general_no_group">Allgemein (ohne Gruppe)</string>
+    <string name="note_fallback">Notiz</string>
+
+    <!-- Note editor and sharing -->
+    <string name="share">Teilen</string>
+    <string name="share_text_images">Teilen (Text &amp; Bilder)</string>
+    <string name="share_pdf">Als PDF teilen</string>
+    <string name="change_group">Gruppe ändern …</string>
+    <string name="delete_note_menu">Notiz löschen …</string>
+    <string name="note_body_hint">Notiz schreiben …</string>
+    <string name="delete_note_title">Notiz löschen?</string>
+    <string name="delete_note_text">Die Notiz und alle Zeichnungen werden endgültig gelöscht.</string>
+    <string name="share_note_chooser">Notiz teilen</string>
+    <string name="share_pdf_chooser">PDF teilen</string>
+
+    <!-- Drawing -->
+    <string name="draw_title">Zeichnen</string>
+    <string name="redo">Wiederholen</string>
+    <string name="extend_page">Seite verlängern</string>
+    <string name="reset_view">Ansicht zurücksetzen</string>
+    <string name="clear_all_menu">Alles löschen …</string>
+    <string name="clear_all_title">Alles löschen?</string>
+    <string name="clear_all_text">Alle Striche werden entfernt. Ein Foto im Hintergrund bleibt erhalten. Mit „Rückgängig“ wiederherstellbar.</string>
+    <string name="tool_pen">Stift</string>
+    <string name="tool_marker">Marker</string>
+    <string name="tool_eraser">Radierer</string>
+    <string name="tool_line">Linie</string>
+    <string name="tool_arrow">Pfeil</string>
+    <string name="tool_rect">Rechteck</string>
+    <string name="tool_ellipse">Ellipse</string>
+
+    <!-- Settings -->
+    <string name="appearance">Darstellung</string>
+    <string name="theme">Design</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="light_tint">Farbton im hellen Design</string>
+    <string name="tint_green">Salbeigrün</string>
+    <string name="tint_blue">Nebelblau</string>
+    <string name="drawing_section">Zeichnen</string>
+    <string name="stylus_only">Nur mit Stift zeichnen</string>
+    <string name="stylus_only_desc">Finger verschieben und zoomen nur (praktisch mit S Pen auf dem Tablet).</string>
+    <string name="reminders_section">Erinnerungen</string>
+    <string name="default_reminder">Standard-Erinnerung</string>
+    <string name="default_reminder_desc">%s (wenn ein Datum gesetzt wird)</string>
+    <string name="notifications">Benachrichtigungen</string>
+    <string name="allowed">Erlaubt</string>
+    <string name="notifications_denied">Nicht erlaubt – antippen, um sie zu erlauben</string>
+    <string name="exact_reminders">Exakte Erinnerungen</string>
+    <string name="exact_denied">Nicht erlaubt – Erinnerungen können sich etwas verzögern. Antippen zum Erlauben.</string>
+    <string name="data_section">Daten</string>
+    <string name="data_desc">Alle Daten bleiben nur auf diesem Gerät. Mit einer Sicherung lassen sie sich auf ein anderes Gerät übertragen.</string>
+    <string name="create_backup">Sicherung erstellen</string>
+    <string name="restore">Wiederherstellen</string>
+    <string name="backup_done">Gesichert: %1$d Todos, %2$d Notizen, %3$d Bilder</string>
+    <string name="restore_done">Wiederhergestellt: %1$d Todos, %2$d Notizen</string>
+    <string name="error_msg">Fehler: %s</string>
+    <string name="restore_title">Sicherung wiederherstellen?</string>
+    <string name="restore_text">Alle aktuellen Todos, Notizen und Bilder werden durch den Inhalt der Sicherung ersetzt.</string>
+    <string name="replace">Ersetzen</string>
+    <string name="err_write">Datei konnte nicht geschrieben werden</string>
+    <string name="err_read">Datei konnte nicht gelesen werden</string>
+    <string name="err_invalid_backup">Keine gültige Docket-Sicherung</string>
+</resources>
